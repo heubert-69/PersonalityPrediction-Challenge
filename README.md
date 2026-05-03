@@ -1,4 +1,5 @@
 🧠 Personality Prediction using Ensemble Learning + Latent Regimes
+---
 📌 Overview
 
 This project tackles a personality classification problem using structured behavioral data.
