@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-aa5f538a75874f7aa220585bb618fd5c/artifacts
+creation_timestamp: 1777804968826
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777805007673
+model_id: m-aa5f538a75874f7aa220585bb618fd5c
+model_type: null
+name: SupportVectorClassifier
+source_run_id: e90ed60b03624b3baaf3e8266af47cdd
+status: 2
+status_message: null

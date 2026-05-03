@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-37e136bcbaf64a3eae5ff94aac179ddc/artifacts
+creation_timestamp: 1777805229063
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777805237917
+model_id: m-37e136bcbaf64a3eae5ff94aac179ddc
+model_type: null
+name: XGBoost
+source_run_id: 47dcea03c140407282d020b0630e4d8a
+status: 2
+status_message: null

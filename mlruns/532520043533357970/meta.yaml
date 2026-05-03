@@ -1,0 +1,6 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/532520043533357970
+creation_time: 1777799400157
+experiment_id: '532520043533357970'
+last_update_time: 1777799400157
+lifecycle_stage: active
+name: Personality Weighted Isotonic Ensemble

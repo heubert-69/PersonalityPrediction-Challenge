@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/5e62f96d8632415d8b289a6ee30cc4e8/artifacts
+end_time: 1777797789722
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: 5e62f96d8632415d8b289a6ee30cc4e8
+run_name: Logistic Regression Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777797788092
+status: 4
+tags: []
+user_id: voltsy

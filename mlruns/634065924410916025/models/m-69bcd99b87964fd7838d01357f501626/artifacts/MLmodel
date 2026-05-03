@@ -1,0 +1,22 @@
+artifact_path: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-69bcd99b87964fd7838d01357f501626/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.6.0
+model_id: m-69bcd99b87964fd7838d01357f501626
+model_size_bytes: 2742
+model_uuid: m-69bcd99b87964fd7838d01357f501626
+prompts: null
+run_id: c83ff91a8f6e40ff98d0b2860edc2a1e
+utc_time_created: '2026-05-03 08:45:02.684347'

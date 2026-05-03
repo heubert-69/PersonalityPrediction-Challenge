@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/42ee6b5777664b11bc414e1393c8dfe5/artifacts
+end_time: 1777798610821
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: 42ee6b5777664b11bc414e1393c8dfe5
+run_name: LightGBM Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777798577542
+status: 3
+tags: []
+user_id: voltsy

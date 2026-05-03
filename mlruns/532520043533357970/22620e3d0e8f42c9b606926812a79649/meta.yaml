@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/532520043533357970/22620e3d0e8f42c9b606926812a79649/artifacts
+end_time: 1777808997485
+entry_point_name: ''
+experiment_id: '532520043533357970'
+lifecycle_stage: active
+run_id: 22620e3d0e8f42c9b606926812a79649
+run_name: WeightedIsotonicEnsemble
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777805329334
+status: 3
+tags: []
+user_id: voltsy

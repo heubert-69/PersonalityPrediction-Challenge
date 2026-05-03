@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-267ac56a36104d8c930443d1bf977f42/artifacts
+creation_timestamp: 1777798008452
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777798019439
+model_id: m-267ac56a36104d8c930443d1bf977f42
+model_type: null
+name: RandomForestClassifier
+source_run_id: 47116baaac8b485183d255d62af16e33
+status: 2
+status_message: null

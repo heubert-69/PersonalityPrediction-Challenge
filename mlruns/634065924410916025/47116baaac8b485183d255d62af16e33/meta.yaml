@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/47116baaac8b485183d255d62af16e33/artifacts
+end_time: 1777798019448
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: 47116baaac8b485183d255d62af16e33
+run_name: RandomForestClassifier Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777797975871
+status: 3
+tags: []
+user_id: voltsy

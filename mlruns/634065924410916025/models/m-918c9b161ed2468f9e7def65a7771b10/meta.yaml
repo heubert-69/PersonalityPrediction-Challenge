@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-918c9b161ed2468f9e7def65a7771b10/artifacts
+creation_timestamp: 1777805108809
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777805177757
+model_id: m-918c9b161ed2468f9e7def65a7771b10
+model_type: null
+name: LightGBM
+source_run_id: e8b531224856451e905506e3267b32ca
+status: 2
+status_message: null

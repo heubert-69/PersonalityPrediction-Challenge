@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/532520043533357970/models/m-187524b58ae24afdab16e8b0b11e18bb/artifacts
+creation_timestamp: 1777808934631
+experiment_id: '532520043533357970'
+last_updated_timestamp: 1777808997412
+model_id: m-187524b58ae24afdab16e8b0b11e18bb
+model_type: null
+name: weighted_isotonic_ensemble
+source_run_id: 22620e3d0e8f42c9b606926812a79649
+status: 2
+status_message: null

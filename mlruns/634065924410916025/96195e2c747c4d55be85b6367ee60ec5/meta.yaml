@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/96195e2c747c4d55be85b6367ee60ec5/artifacts
+end_time: 1777805328092
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: 96195e2c747c4d55be85b6367ee60ec5
+run_name: CatBoost Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777805237929
+status: 3
+tags: []
+user_id: voltsy

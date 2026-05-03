@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-69bcd99b87964fd7838d01357f501626/artifacts
+creation_timestamp: 1777797902593
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777797975793
+model_id: m-69bcd99b87964fd7838d01357f501626
+model_type: null
+name: Logistic Regression
+source_run_id: c83ff91a8f6e40ff98d0b2860edc2a1e
+status: 2
+status_message: null

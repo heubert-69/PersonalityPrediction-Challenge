@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-8d5cd6b1a1de4c0cb056fbea28bfe4d4/artifacts
+creation_timestamp: 1777798707738
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777798717399
+model_id: m-8d5cd6b1a1de4c0cb056fbea28bfe4d4
+model_type: null
+name: CatBoost
+source_run_id: dabd9f5a6ba04c009336fe4c70c0959b
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/47dcea03c140407282d020b0630e4d8a/artifacts
+end_time: 1777805237924
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: 47dcea03c140407282d020b0630e4d8a
+run_name: XGBoost Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777805179103
+status: 3
+tags: []
+user_id: voltsy

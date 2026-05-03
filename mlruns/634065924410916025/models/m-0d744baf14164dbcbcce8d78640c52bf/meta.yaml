@@ -1,0 +1,10 @@
+artifact_location: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/models/m-0d744baf14164dbcbcce8d78640c52bf/artifacts
+creation_timestamp: 1777805016644
+experiment_id: '634065924410916025'
+last_updated_timestamp: 1777805031652
+model_id: m-0d744baf14164dbcbcce8d78640c52bf
+model_type: null
+name: Gaussian Naive Bayes
+source_run_id: b5ed6acebe68485888f1e17500cb8c52
+status: 2
+status_message: null

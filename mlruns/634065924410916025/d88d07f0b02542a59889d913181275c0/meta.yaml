@@ -1,0 +1,14 @@
+artifact_uri: file:///home/voltsy/Projects/PersonalityPrediction/mlruns/634065924410916025/d88d07f0b02542a59889d913181275c0/artifacts
+end_time: 1777798577538
+entry_point_name: ''
+experiment_id: '634065924410916025'
+lifecycle_stage: active
+run_id: d88d07f0b02542a59889d913181275c0
+run_name: Gaussian Naive Bayes Evaluation
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777798566790
+status: 3
+tags: []
+user_id: voltsy
