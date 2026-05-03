@@ -28,13 +28,13 @@ Instead of relying purely on model complexity, this project emphasizes:
 
 Raw behavioral features:
 
-Time_spent_Alone
-Stage_fear
-Social_event_attendance
-Going_outside
-Drained_after_socializing
-Friends_circle_size
-Post_frequency
+- Time_spent_Alone
+- Stage_fear
+- Social_event_attendance
+- Going_outside
+- Drained_after_socializing
+- Friends_circle_size
+- Post_frequency
 
 ---
 
